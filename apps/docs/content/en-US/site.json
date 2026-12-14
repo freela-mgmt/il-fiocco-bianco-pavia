@@ -12,7 +12,7 @@
     },
     {
       "title": "Architecture and shift keys",
-      "text": "ContentFactory extends AbstractFactory and receives ConfigManager. infra.cms.provider=json; infra.config.provider=json, with env config adapter. CMS and configuration boundaries validate with Zod. Tokens and components are separate packages."
+      "text": "ContentFactory extends AbstractFactory and receives ConfigManager. infra.cms.provider=json; infra.config.provider=json, with env config adapter. CMS and configuration boundaries validate with Zod. Tokens and components are separate packages. UI/UX Pro Max accent/CTA is floral pink with black on-accent text; CTA outlines retain reference geometry."
     },
     {
       "title": "Checks and preview limits",
