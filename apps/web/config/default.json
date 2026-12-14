@@ -1,0 +1,15 @@
+{
+  "basePath": "/il-fiocco-bianco-pavia",
+  "siteUrl": "https://freela-mgmt.github.io",
+  "infra": {
+    "config": {
+      "provider": "json"
+    },
+    "cms": {
+      "provider": "json",
+      "json": {
+        "locale": "it-IT"
+      }
+    }
+  }
+}

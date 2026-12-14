@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "id": "stock-7965228",
+      "source_ids": [
+        "stock-public-page"
+      ],
+      "source_url": "https://www.pexels.com/photo/white-flowers-on-white-background-7965228/",
+      "download_url": "https://images.pexels.com/photos/7965228/pexels-photo-7965228.jpeg?auto=compress&cs=tinysrgb&w=1800",
+      "local_path": "research/il-fiocco-bianco-pavia/assets/photos/stock/7965228.jpg",
+      "status": "downloaded",
+      "media_type": "image",
+      "description": "Illustrative botanical stock photography; not the establishment or its work.",
+      "suggested_use": "Preview media slots with an illustrative imagery notice.",
+      "rights_status": "licensed",
+      "rights_evidence": {
+        "license_url": "https://www.pexels.com/license/",
+        "checked_at": "2026-12-14T15:05:11.477991+00:00",
+        "method": "Public source page and public license; direct CDN response validated. Browser source attempts blocked, cached public page inspected."
+      },
+      "sha256": "b789e54abbc3a54df406a64b9fb2e288adb2432d65646f7808ed0aa3620b6fd0",
+      "bytes": 162402
+    },
+    {
+      "id": "stock-14770838",
+      "source_ids": [
+        "stock-public-page"
+      ],
+      "source_url": "https://www.pexels.com/photo/flowers-bouquet-on-white-background-14770838/",
+      "download_url": "https://images.pexels.com/photos/14770838/pexels-photo-14770838.jpeg?auto=compress&cs=tinysrgb&w=1800",
+      "local_path": "research/il-fiocco-bianco-pavia/assets/photos/stock/14770838.jpg",
+      "status": "downloaded",
+      "media_type": "image",
+      "description": "Illustrative botanical stock photography; not the establishment or its work.",
+      "suggested_use": "Preview media slots with an illustrative imagery notice.",
+      "rights_status": "licensed",
+      "rights_evidence": {
+        "license_url": "https://www.pexels.com/license/",
+        "checked_at": "2026-12-14T15:05:11.477991+00:00",
+        "method": "Public source page and public license; direct CDN response validated. Browser source attempts blocked, cached public page inspected."
+      },
+      "sha256": "b26b1d09308022c6c99541a3408c795a3bfb9a86488b0e729620e5cb61a82a0e",
+      "bytes": 183826
+    },
+    {
+      "id": "stock-8916379",
+      "source_ids": [
+        "stock-public-page"
+      ],
+      "source_url": "https://www.pexels.com/photo/close-up-of-flowers-on-a-white-background-8916379/",
+      "download_url": "https://images.pexels.com/photos/8916379/pexels-photo-8916379.jpeg?auto=compress&cs=tinysrgb&w=1800",
+      "local_path": "research/il-fiocco-bianco-pavia/assets/photos/stock/8916379.jpg",
+      "status": "downloaded",
+      "media_type": "image",
+      "description": "Illustrative botanical stock photography; not the establishment or its work.",
+      "suggested_use": "Preview media slots with an illustrative imagery notice.",
+      "rights_status": "licensed",
+      "rights_evidence": {
+        "license_url": "https://www.pexels.com/license/",
+        "checked_at": "2026-12-14T15:05:11.477991+00:00",
+        "method": "Public source page and public license; direct CDN response validated. Browser source attempts blocked, cached public page inspected."
+      },
+      "sha256": "8ce5c4aa966c5fa26f52c2c55a747d457f53c06162ffb31992acb4e30aeb3b05",
+      "bytes": 255043
+    },
+    {
+      "id": "stock-27127313",
+      "source_ids": [
+        "stock-public-page"
+      ],
+      "source_url": "https://www.pexels.com/photo/flowers-on-white-background-27127313/",
+      "download_url": "https://images.pexels.com/photos/27127313/pexels-photo-27127313.jpeg?auto=compress&cs=tinysrgb&w=1800",
+      "local_path": "research/il-fiocco-bianco-pavia/assets/photos/stock/27127313.jpg",
+      "status": "downloaded",
+      "media_type": "image",
+      "description": "Illustrative botanical stock photography; not the establishment or its work.",
+      "suggested_use": "Preview media slots with an illustrative imagery notice.",
+      "rights_status": "licensed",
+      "rights_evidence": {
+        "license_url": "https://www.pexels.com/license/",
+        "checked_at": "2026-12-14T15:05:11.477991+00:00",
+        "method": "Public source page and public license; direct CDN response validated. Browser source attempts blocked, cached public page inspected."
+      },
+      "sha256": "7a018edd5dcd2cb1b108b50f9a41546828adc2d36e2e46be10d5ca98385e9cee",
+      "bytes": 96080
+    },
+    {
+      "id": "stock-11034813",
+      "source_ids": [
+        "stock-public-page"
+      ],
+      "source_url": "https://www.pexels.com/photo/variety-of-flowers-on-white-background-11034813/",
+      "download_url": "https://images.pexels.com/photos/11034813/pexels-photo-11034813.jpeg?auto=compress&cs=tinysrgb&w=1800",
+      "local_path": "research/il-fiocco-bianco-pavia/assets/photos/stock/11034813.jpg",
+      "status": "downloaded",
+      "media_type": "image",
+      "description": "Illustrative botanical stock photography; not the establishment or its work.",
+      "suggested_use": "Preview media slots with an illustrative imagery notice.",
+      "rights_status": "licensed",
+      "rights_evidence": {
+        "license_url": "https://www.pexels.com/license/",
+        "checked_at": "2026-12-14T15:05:11.477991+00:00",
+        "method": "Public source page and public license; direct CDN response validated. Browser source attempts blocked, cached public page inspected."
+      },
+      "sha256": "235c52eb83e449df00df7e99f2014ee2b92998498d0ded4061967e9f46dd4081",
+      "bytes": 206439
+    },
+    {
+      "id": "stock-unsplash-corner",
+      "source_ids": [
+        "stock-public-page"
+      ],
+      "source_url": "https://unsplash.com/photos/a-bouquet-of-flowers-on-a-white-background-pqV23kQAHbI",
+      "download_url": "https://images.unsplash.com/photo-1719477498569-2d6e69cad50b?auto=format&fit=crop&fm=jpg&q=85&w=1800",
+      "local_path": "research/il-fiocco-bianco-pavia/assets/photos/stock/unsplash-corner.jpg",
+      "status": "downloaded",
+      "media_type": "image",
+      "description": "Illustrative botanical stock photography; not the establishment or its work.",
+      "suggested_use": "Preview media slots with an illustrative imagery notice.",
+      "rights_status": "licensed",
+      "rights_evidence": {
+        "license_url": "https://unsplash.com/license",
+        "checked_at": "2026-12-14T15:05:11.477991+00:00",
+        "method": "Public source page and public license; direct CDN response validated. Browser source attempts blocked, cached public page inspected."
+      },
+      "sha256": "4079b4caf37860994d72d15e7d41cbc8a6c58b6b39dea143f1665caba82c092e",
+      "bytes": 217833
+    },
+    {
+      "id": "stock-leaves-video",
+      "source_ids": [
+        "isorepublic"
+      ],
+      "source_url": "https://isorepublic.com/video/green-leaves/",
+      "download_url": "https://isorepublic.com/wp-content/uploads/2019/04/iso-republic-moving-green-leaves.mp4",
+      "local_path": "research/il-fiocco-bianco-pavia/assets/videos/stock/leaves-original.mp4",
+      "status": "downloaded",
+      "media_type": "video",
+      "description": "Green leaves moving in wind, Jeffrey Betts, 9.033 seconds,1920×1080.",
+      "suggested_use": "Illustrative muted background; optimized copy with reduced-motion poster and pause control.",
+      "rights_status": "licensed",
+      "rights_evidence": {
+        "license": "CC0",
+        "url": "https://isorepublic.com/license/"
+      },
+      "sha256": "4af2e2e86e7872ac964e76bf82aa5fbbf278be025250c4808638ee433c9842f9",
+      "method": "Public Playwright request200 video/mp4; ffprobe validated; ordinary HTTP attempt403 preserved."
+    }
+  ],
+  "notes": "Stock is illustrative; none is presented as the business premises/work. Business and reference media are excluded from production."
+}

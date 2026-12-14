@@ -1,0 +1,3 @@
+# Motion plan
+
+Reference-owned initial opacity entrance:1000ms delay,1000ms duration, once; reduced motion removes both. Navigation icon transforms:200ms interruptible CSS, reduced motion instant. Blueprint records encoded botanical background motion; different licensed video acquired from ISO Republic (Jeffrey Betts, CC0), optimized and implemented as a muted loop. Browser inspection confirms playing in view and paused under reduced motion. The footer provides pause/resume; visibility and offscreen pause are implemented. No GSAP, parallax, WebGL or decorative stagger is evidenced. Focus/Escape and keyboard navigation are functional immediately.

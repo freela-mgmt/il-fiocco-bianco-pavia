@@ -1,0 +1,5 @@
+@font-face{font-family:Inter;src:url('../../public/fonts/inter-latin.woff2') format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Playfair Display';src:url('../../public/fonts/playfair-normal.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:'Playfair Display';src:url('../../public/fonts/playfair-italic.ttf') format('truetype');font-weight:400;font-style:italic;font-display:swap}
+@tailwind base;@tailwind components;@tailwind utilities;
+@layer base{html{@apply scroll-auto}body{@apply m-0 bg-paper font-body text-ink}h1,h2,h3{@apply font-display font-normal}a,button{@apply focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary}button{@apply cursor-pointer}::selection{@apply bg-primary text-on-primary}}

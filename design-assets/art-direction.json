@@ -1,0 +1,1658 @@
+{
+  "schema_version": 1,
+  "id": "roman-malli",
+  "library_path": "catalog/art-directions/roman-malli.json",
+  "library_sha256": "98bcb67292387459af84e6e9d7cbf89f27edc687bb45bc8e6038399dd91526e9",
+  "referenceCatalogId": "ref-7c8c6bfd30ff",
+  "source": "catalog",
+  "snapshot": {
+    "schema_version": 1,
+    "id": "roman-malli",
+    "name": "Roman Malli botanical homepage",
+    "status": "ready",
+    "created_on": "2026-12-14",
+    "references": [
+      {
+        "type": "website",
+        "url": "https://www.romanmalli.com/",
+        "canonical_url": "https://www.romanmalli.com/",
+        "evidence_path": "catalog/art-directions/references/roman-malli/engineering/evidence/desktop-full.png",
+        "sha256": "1bc5c78382e586501e79c5efa508b0d6b7679e0ffe5bd9ce3c7faf4aabd4852e",
+        "author": "Roman Malli original website; designer unknown",
+        "method": "Public Playwright DOM and live visual inspection desktop/mobile",
+        "limitations": "Homepage only; intermediate widths and newsletter submission not tested."
+      }
+    ],
+    "engineering": "catalog/art-directions/references/roman-malli/engineering/blueprint.json",
+    "observed_visuals": "Photographic botanical frame on white, centered logo slot, alternating half and quarter columns, encoded moving botanical background, overlapping feature panel, thin enquiry line, contact footer.",
+    "art_direction_prompt": "Follow measured section and container hierarchy, responsive ordering, proportions and evidenced motion. Replace content and every photographic/video asset with the new business and authorized media. UI/UX Pro Max supplies colors and typography.",
+    "global_rules": [
+      "White photographic botanical hero with centered brand slot",
+      "Full-bleed 50/50 intro",
+      "Alternating four quarter columns; mobile stack and hidden decorative fourth image",
+      "50/25/25 offset composition",
+      "Overlapping feature and text-first mobile order",
+      "Thin enquiry line and botanical contact footer",
+      "Initial opacity entrance, encoded botanical background motion and navigation state feedback"
+    ],
+    "section_rules": {
+      "hero": {
+        "root_node": "node-34",
+        "composition": "Botanical frame and centered logo"
+      },
+      "intro": {
+        "root_node": "node-47",
+        "composition": "Half text, half landscape photo"
+      },
+      "quarters": {
+        "root_node": "node-58",
+        "composition": "Four alternating quarter columns"
+      },
+      "offset": {
+        "root_node": "node-76",
+        "composition": "Half text, transparent quarter, photo quarter"
+      },
+      "feature": {
+        "root_node": "node-89",
+        "composition": "Overlapping feature panel and landscape image"
+      },
+      "enquiry": {
+        "root_node": "node-104",
+        "composition": "Newsletter line"
+      },
+      "footer": {
+        "root_node": "node-126",
+        "composition": "Botanical footer and contact columns"
+      }
+    },
+    "default_section_rule": "Preserve measured composition; document factual/accessibility adaptations.",
+    "media_requirements": [
+      {
+        "id": "media-node-8",
+        "node_id": "node-8",
+        "type": "image",
+        "geometry": {
+          "desktop": {
+            "bbox_document": {
+              "x": 0,
+              "y": 2390,
+              "width": 0,
+              "height": 0
+            },
+            "computed_style": {
+              "display": "inline",
+              "position": "static",
+              "gridTemplateColumns": "none",
+              "flexDirection": "row",
+              "padding": "0px",
+              "margin": "0px",
+              "gap": "normal",
+              "zIndex": "auto",
+              "overflow": "clip",
+              "transform": "none",
+              "opacity": "1",
+              "font": "11.4px / 23px Muli, Arial, Helvetica, sans-serif",
+              "lineHeight": "23px",
+              "letterSpacing": "0.75px",
+              "color": "rgb(33, 37, 41)",
+              "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "transition": "all",
+              "animation": "none",
+              "clipPath": "none"
+            },
+            "visibility": "hidden",
+            "units": "CSS px",
+            "coordinate_note": "Fixed/sticky elements require scroll offset normalization; use actual CSS top/right anchors, not document y."
+          },
+          "mobile": {
+            "bbox_document": {
+              "x": 0,
+              "y": 2526,
+              "width": 0,
+              "height": 0
+            },
+            "computed_style": {
+              "display": "inline",
+              "position": "static",
+              "gridTemplateColumns": "none",
+              "flexDirection": "row",
+              "padding": "0px",
+              "margin": "0px",
+              "gap": "normal",
+              "zIndex": "auto",
+              "overflow": "clip",
+              "transform": "none",
+              "opacity": "1",
+              "font": "11.4px / 23px Muli, Arial, Helvetica, sans-serif",
+              "lineHeight": "23px",
+              "letterSpacing": "0.75px",
+              "color": "rgb(33, 37, 41)",
+              "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "transition": "all",
+              "animation": "none",
+              "clipPath": "none"
+            },
+            "visibility": "hidden",
+            "units": "CSS px",
+            "coordinate_note": "Fixed/sticky elements require scroll offset normalization; use actual CSS top/right anchors, not document y."
+          }
+        },
+        "source_evidence": "research/reference-engineering/roman-malli-20261214/desktop.html",
+        "reference_asset_use": "Evidence only; forbidden in new production site",
+        "recommended_resolution": "At least rendered width × DPR1; target DPR2 where crop demands it. Slot-specific dimensions are measured in geometry.",
+        "fit_evidence": "Computed objectFit/objectPosition in geometry; intrinsic image ratios in DOM images array.",
+        "briefing_status": "New business imagery must be different; own assets require confirmed rights or licensed stock.",
+        "quality_status": "Geometry measured; production asset suitability requires direct visual review."
+      },
+      {
+        "id": "media-node-13",
+        "node_id": "node-13",
+        "type": "image",
+        "geometry": {
+          "desktop": {
+            "bbox_document": {
+              "x": 0,
+              "y": 2390,
+              "width": 0,
+              "height": 0
+            },
+            "computed_style": {
+              "display": "inline",
+              "position": "static",
+              "gridTemplateColumns": "none",
+              "flexDirection": "row",
+              "padding": "0px",
+              "margin": "0px",
+              "gap": "normal",
+              "zIndex": "auto",
+              "overflow": "clip",
+              "transform": "none",
+              "opacity": "1",
+              "font": "11.4px / 23px Muli, Arial, Helvetica, sans-serif",
+              "lineHeight": "23px",
+              "letterSpacing": "0.75px",
+              "color": "rgb(33, 37, 41)",
+              "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "transition": "all",
+              "animation": "none",
+              "clipPath": "none"
+            },
+            "visibility": "hidden",
+            "units": "CSS px",
+            "coordinate_note": "Fixed/sticky elements require scroll offset normalization; use actual CSS top/right anchors, not document y."
+          },
+          "mobile": {
+            "bbox_document": {
+              "x": 0,
+              "y": 2526,
+              "width": 0,
+              "height": 0
+            },
+            "computed_style": {
+              "display": "inline",
+              "position": "static",
+              "gridTemplateColumns": "none",
+              "flexDirection": "row",
+              "padding": "0px",
+              "margin": "0px",
+              "gap": "normal",
+              "zIndex": "auto",
+              "overflow": "clip",
+              "transform": "none",
+              "opacity": "1",
+              "font": "11.4px / 23px Muli, Arial, Helvetica, sans-serif",
+              "lineHeight": "23px",
+              "letterSpacing": "0.75px",
+              "color": "rgb(33, 37, 41)",
+              "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "transition": "all",
+              "animation": "none",
+              "clipPath": "none"
+            },
+            "visibility": "hidden",
+            "units": "CSS px",
+            "coordinate_note": "Fixed/sticky elements require scroll offset normalization; use actual CSS top/right anchors, not document y."
+          }
+        },
+        "source_evidence": "research/reference-engineering/roman-malli-20261214/desktop.html",
+        "reference_asset_use": "Evidence only; forbidden in new production site",
+        "recommended_resolution": "At least rendered width × DPR1; target DPR2 where crop demands it. Slot-specific dimensions are measured in geometry.",
+        "fit_evidence": "Computed objectFit/objectPosition in geometry; intrinsic image ratios in DOM images array.",
+        "briefing_status": "New business imagery must be different; own assets require confirmed rights or licensed stock.",
+        "quality_status": "Geometry measured; production asset suitability requires direct visual review."
+      },
+      {
+        "id": "media-node-35",
+        "node_id": "node-35",
+        "type": "image",
+        "geometry": {
+          "desktop": {
+            "bbox_document": {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 592
+            },
+            "computed_style": {
+              "display": "block",
+              "position": "static",
+              "gridTemplateColumns": "none",
+              "flexDirection": "row",
+              "padding": "0px",
+              "margin": "0px",
+              "gap": "normal",
+              "zIndex": "auto",
+              "overflow": "clip",
+              "transform": "none",
+              "opacity": "1",
+              "font": "11.4px / 23px Muli, Arial, Helvetica, sans-serif",
+              "lineHeight": "23px",
+              "letterSpacing": "0.75px",
+              "color": "rgb(33, 37, 41)",
+              "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "transition": "all",
+              "animation": "none",
+              "clipPath": "none"
+            },
+            "visibility": "visible",
+            "units": "CSS px",
+            "coordinate_note": "Fixed/sticky elements require scroll offset normalization; use actual CSS top/right anchors, not document y."
+          },
+          "mobile": {
+            "bbox_document": {
+              "x": 0,
+              "y": 2526,
+              "width": 0,
+              "height": 0
+            },
+            "computed_style": {
+              "display": "none",
+              "position": "static",
+              "gridTemplateColumns": "none",
+              "flexDirection": "row",
+              "padding": "0px",
+              "margin": "0px",
+              "gap": "normal",
+              "zIndex": "auto",
+              "overflow": "clip",
+              "transform": "none",
+              "opacity": "1",
+              "font": "11.4px / 23px Muli, Arial, Helvetica, sans-serif",
+              "lineHeight": "23px",
+              "letterSpacing": "0.75px",
+              "color": "rgb(33, 37, 41)",
+              "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "transition": "all",
+              "animation": "none",
+              "clipPath": "none"
+            },
+            "visibility": "hidden",
+            "units": "CSS px",
+            "coordinate_note": "Fixed/sticky elements require scroll offset normalization; use actual CSS top/right anchors, not document y."
+          }
+        },
+        "source_evidence": "research/reference-engineering/roman-malli-20261214/desktop.html",
+        "reference_asset_use": "Evidence only; forbidden in new production site",
+        "recommended_resolution": "At least rendered width × DPR1; target DPR2 where crop demands it. Slot-specific dimensions are measured in geometry.",
+        "fit_evidence": "Computed objectFit/objectPosition in geometry; intrinsic image ratios in DOM images array.",
+        "briefing_status": "New business imagery must be different; own assets require confirmed rights or licensed stock.",
+        "quality_status": "Geometry measured; production asset suitability requires direct visual review."
+      },
+      {
+        "id": "media-node-36",
+        "node_id": "node-36",
+        "type": "image",
+        "geometry": {
+          "desktop": {
+            "bbox_document": {
+              "x": 0,
+              "y": 2390,
+              "width": 0,
+              "height": 0
+            },
+            "computed_style": {
+              "display": "none",
+              "position": "static",
+              "gridTemplateColumns": "none",
+              "flexDirection": "row",
+              "padding": "0px",
+              "margin": "0px",
+              "gap": "normal",
+              "zIndex": "auto",
+              "overflow": "clip",
+              "transform": "none",
+              "opacity": "1",
+              "font": "11.4px / 23px Muli, Arial, Helvetica, sans-serif",
+              "lineHeight": "23px",
+              "letterSpacing": "0.75px",
+              "color": "rgb(33, 37, 41)",
+              "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "transition": "all",
+              "animation": "none",
+              "clipPath": "none"
+            },
+            "visibility": "hidden",
+            "units": "CSS px",
+            "coordinate_note": "Fixed/sticky elements require scroll offset normalization; use actual CSS top/right anchors, not document y."
+          },
+          "mobile": {
+            "bbox_document": {
+              "x": 0,
+              "y": 2526,
+              "width": 0,
+              "height": 0
+            },
+            "computed_style": {
+              "display": "none",
+              "position": "static",
+              "gridTemplateColumns": "none",
+              "flexDirection": "row",
+              "padding": "0px",
+              "margin": "0px",
+              "gap": "normal",
+              "zIndex": "auto",
+              "overflow": "clip",
+              "transform": "none",
+              "opacity": "1",
+              "font": "11.4px / 23px Muli, Arial, Helvetica, sans-serif",
+              "lineHeight": "23px",
+              "letterSpacing": "0.75px",
+              "color": "rgb(33, 37, 41)",
+              "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "transition": "all",
+              "animation": "none",
+              "clipPath": "none"
+            },
+            "visibility": "hidden",
+            "units": "CSS px",
+            "coordinate_note": "Fixed/sticky elements require scroll offset normalization; use actual CSS top/right anchors, not document y."
+          }
+        },
+        "source_evidence": "research/reference-engineering/roman-malli-20261214/desktop.html",
+        "reference_asset_use": "Evidence only; forbidden in new production site",
+        "recommended_resolution": "At least rendered width × DPR1; target DPR2 where crop demands it. Slot-specific dimensions are measured in geometry.",
+        "fit_evidence": "Computed objectFit/objectPosition in geometry; intrinsic image ratios in DOM images array.",
+        "briefing_status": "New business imagery must be different; own assets require confirmed rights or licensed stock.",
+        "quality_status": "Geometry measured; production asset suitability requires direct visual review."
+      },
+      {
+        "id": "media-node-37",
+        "node_id": "node-37",
+        "type": "image",
+        "geometry": {
+          "desktop": {
+            "bbox_document": {
+              "x": 0,
+              "y": 2390,
+              "width": 0,
+              "height": 0
+            },
+            "computed_style": {
+              "display": "none",
+              "position": "static",
+              "gridTemplateColumns": "none",
+              "flexDirection": "row",
+              "padding": "0px",
+              "margin": "0px",
+              "gap": "normal",
+              "zIndex": "auto",
+              "overflow": "clip",
+              "transform": "none",
+              "opacity": "1",
+              "font": "11.4px / 23px Muli, Arial, Helvetica, sans-serif",
+              "lineHeight": "23px",
+              "letterSpacing": "0.75px",
+              "color": "rgb(33, 37, 41)",
+              "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "transition": "all",
+              "animation": "none",
+              "clipPath": "none"
+            },
+            "visibility": "hidden",
+            "units": "CSS px",
+            "coordinate_note": "Fixed/sticky elements require scroll offset normalization; use actual CSS top/right anchors, not document y."
+          },
+          "mobile": {
+            "bbox_document": {
+              "x": 0,
+              "y": 0,
+              "width": 390,
+              "height": 695.859375
+            },
+            "computed_style": {
+              "display": "block",
+              "position": "static",
+              "gridTemplateColumns": "none",
+              "flexDirection": "row",
+              "padding": "0px",
+              "margin": "0px",
+              "gap": "normal",
+              "zIndex": "auto",
+              "overflow": "clip",
+              "transform": "none",
+              "opacity": "1",
+              "font": "11.4px / 23px Muli, Arial, Helvetica, sans-serif",
+              "lineHeight": "23px",
+              "letterSpacing": "0.75px",
+              "color": "rgb(33, 37, 41)",
+              "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "transition": "all",
+              "animation": "none",
+              "clipPath": "none"
+            },
+            "visibility": "visible",
+            "units": "CSS px",
+            "coordinate_note": "Fixed/sticky elements require scroll offset normalization; use actual CSS top/right anchors, not document y."
+          }
+        },
+        "source_evidence": "research/reference-engineering/roman-malli-20261214/desktop.html",
+        "reference_asset_use": "Evidence only; forbidden in new production site",
+        "recommended_resolution": "At least rendered width × DPR1; target DPR2 where crop demands it. Slot-specific dimensions are measured in geometry.",
+        "fit_evidence": "Computed objectFit/objectPosition in geometry; intrinsic image ratios in DOM images array.",
+        "briefing_status": "New business imagery must be different; own assets require confirmed rights or licensed stock.",
+        "quality_status": "Geometry measured; production asset suitability requires direct visual review."
+      },
+      {
+        "id": "media-node-39",
+        "node_id": "node-39",
+        "type": "image",
+        "geometry": {
+          "desktop": {
+            "bbox_document": {
+              "x": 620,
+              "y": 126.90625,
+              "width": 190,
+              "height": 228.296875
+            },
+            "computed_style": {
+              "display": "inline",
+              "position": "static",
+              "gridTemplateColumns": "none",
+              "flexDirection": "row",
+              "padding": "0px",
+              "margin": "0px",
+              "gap": "normal",
+              "zIndex": "auto",
+              "overflow": "clip",
+              "transform": "none",
+              "opacity": "1",
+              "font": "11.4px / 23px Muli, Arial, Helvetica, sans-serif",
+              "lineHeight": "23px",
+              "letterSpacing": "0.75px",
+              "color": "rgb(33, 37, 41)",
+              "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "transition": "all",
+              "animation": "none",
+              "clipPath": "none"
+            },
+            "visibility": "visible",
+            "units": "CSS px",
+            "coordinate_note": "Fixed/sticky elements require scroll offset normalization; use actual CSS top/right anchors, not document y."
+          },
+          "mobile": {
+            "bbox_document": {
+              "x": 135,
+              "y": 273.328125,
+              "width": 120,
+              "height": 144.1875
+            },
+            "computed_style": {
+              "display": "inline",
+              "position": "static",
+              "gridTemplateColumns": "none",
+              "flexDirection": "row",
+              "padding": "0px",
+              "margin": "0px",
+              "gap": "normal",
+              "zIndex": "auto",
+              "overflow": "clip",
+              "transform": "none",
+              "opacity": "1",
+              "font": "11.4px / 23px Muli, Arial, Helvetica, sans-serif",
+              "lineHeight": "23px",
+              "letterSpacing": "0.75px",
+              "color": "rgb(33, 37, 41)",
+              "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "transition": "all",
+              "animation": "none",
+              "clipPath": "none"
+            },
+            "visibility": "visible",
+            "units": "CSS px",
+            "coordinate_note": "Fixed/sticky elements require scroll offset normalization; use actual CSS top/right anchors, not document y."
+          }
+        },
+        "source_evidence": "research/reference-engineering/roman-malli-20261214/desktop.html",
+        "reference_asset_use": "Evidence only; forbidden in new production site",
+        "recommended_resolution": "At least rendered width × DPR1; target DPR2 where crop demands it. Slot-specific dimensions are measured in geometry.",
+        "fit_evidence": "Computed objectFit/objectPosition in geometry; intrinsic image ratios in DOM images array.",
+        "briefing_status": "New business imagery must be different; own assets require confirmed rights or licensed stock.",
+        "quality_status": "Geometry measured; production asset suitability requires direct visual review."
+      },
+      {
+        "id": "media-node-43",
+        "node_id": "node-43",
+        "type": "video",
+        "geometry": {
+          "desktop": {
+            "bbox_document": {
+              "x": 0,
+              "y": 592,
+              "width": 1440,
+              "height": 2560
+            },
+            "computed_style": {
+              "display": "inline-block",
+              "position": "static",
+              "gridTemplateColumns": "none",
+              "flexDirection": "row",
+              "padding": "0px",
+              "margin": "0px",
+              "gap": "normal",
+              "zIndex": "auto",
+              "overflow": "clip",
+              "transform": "none",
+              "opacity": "1",
+              "font": "11.4px / 23px Muli, Arial, Helvetica, sans-serif",
+              "lineHeight": "23px",
+              "letterSpacing": "0.75px",
+              "color": "rgb(33, 37, 41)",
+              "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+              "objectFit": "contain",
+              "objectPosition": "50% 50%",
+              "transition": "all",
+              "animation": "none",
+              "clipPath": "none"
+            },
+            "visibility": "visible",
+            "units": "CSS px",
+            "coordinate_note": "Fixed/sticky elements require scroll offset normalization; use actual CSS top/right anchors, not document y."
+          },
+          "mobile": {
+            "bbox_document": {
+              "x": 0,
+              "y": 695.859375,
+              "width": 390,
+              "height": 693.328125
+            },
+            "computed_style": {
+              "display": "inline-block",
+              "position": "static",
+              "gridTemplateColumns": "none",
+              "flexDirection": "row",
+              "padding": "0px",
+              "margin": "0px",
+              "gap": "normal",
+              "zIndex": "auto",
+              "overflow": "clip",
+              "transform": "none",
+              "opacity": "1",
+              "font": "11.4px / 23px Muli, Arial, Helvetica, sans-serif",
+              "lineHeight": "23px",
+              "letterSpacing": "0.75px",
+              "color": "rgb(33, 37, 41)",
+              "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+              "objectFit": "contain",
+              "objectPosition": "50% 50%",
+              "transition": "all",
+              "animation": "none",
+              "clipPath": "none"
+            },
+            "visibility": "visible",
+            "units": "CSS px",
+            "coordinate_note": "Fixed/sticky elements require scroll offset normalization; use actual CSS top/right anchors, not document y."
+          }
+        },
+        "source_evidence": "research/reference-engineering/roman-malli-20261214/desktop.html",
+        "reference_asset_use": "Evidence only; forbidden in new production site",
+        "recommended_resolution": "At least rendered width × DPR1; target DPR2 where crop demands it. Slot-specific dimensions are measured in geometry.",
+        "fit_evidence": "Computed objectFit/objectPosition in geometry; intrinsic image ratios in DOM images array.",
+        "briefing_status": "New business imagery must be different; own assets require confirmed rights or licensed stock.",
+        "quality_status": "Geometry measured; production asset suitability requires direct visual review."
+      },
+      {
+        "id": "media-node-55",
+        "node_id": "node-55",
+        "type": "image",
+        "geometry": {
+          "desktop": {
+            "bbox_document": {
+              "x": 720,
+              "y": 592,
+              "width": 720,
+              "height": 514.609375
+            },
+            "computed_style": {
+              "display": "block",
+              "position": "static",
+              "gridTemplateColumns": "none",
+              "flexDirection": "row",
+              "padding": "0px",
+              "margin": "0px",
+              "gap": "normal",
+              "zIndex": "auto",
+              "overflow": "clip",
+              "transform": "none",
+              "opacity": "1",
+              "font": "11.4px / 23px Muli, Arial, Helvetica, sans-serif",
+              "lineHeight": "23px",
+              "letterSpacing": "0.75px",
+              "color": "rgb(33, 37, 41)",
+              "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "transition": "all",
+              "animation": "none",
+              "clipPath": "none"
+            },
+            "visibility": "visible",
+            "units": "CSS px",
+            "coordinate_note": "Fixed/sticky elements require scroll offset normalization; use actual CSS top/right anchors, not document y."
+          },
+          "mobile": {
+            "bbox_document": {
+              "x": 0,
+              "y": 2526,
+              "width": 0,
+              "height": 0
+            },
+            "computed_style": {
+              "display": "none",
+              "position": "static",
+              "gridTemplateColumns": "none",
+              "flexDirection": "row",
+              "padding": "0px",
+              "margin": "0px",
+              "gap": "normal",
+              "zIndex": "auto",
+              "overflow": "clip",
+              "transform": "none",
+              "opacity": "1",
+              "font": "11.4px / 23px Muli, Arial, Helvetica, sans-serif",
+              "lineHeight": "23px",
+              "letterSpacing": "0.75px",
+              "color": "rgb(33, 37, 41)",
+              "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "transition": "all",
+              "animation": "none",
+              "clipPath": "none"
+            },
+            "visibility": "hidden",
+            "units": "CSS px",
+            "coordinate_note": "Fixed/sticky elements require scroll offset normalization; use actual CSS top/right anchors, not document y."
+          }
+        },
+        "source_evidence": "research/reference-engineering/roman-malli-20261214/desktop.html",
+        "reference_asset_use": "Evidence only; forbidden in new production site",
+        "recommended_resolution": "At least rendered width × DPR1; target DPR2 where crop demands it. Slot-specific dimensions are measured in geometry.",
+        "fit_evidence": "Computed objectFit/objectPosition in geometry; intrinsic image ratios in DOM images array.",
+        "briefing_status": "New business imagery must be different; own assets require confirmed rights or licensed stock.",
+        "quality_status": "Geometry measured; production asset suitability requires direct visual review."
+      },
+      {
+        "id": "media-node-56",
+        "node_id": "node-56",
+        "type": "image",
+        "geometry": {
+          "desktop": {
+            "bbox_document": {
+              "x": 0,
+              "y": 2390,
+              "width": 0,
+              "height": 0
+            },
+            "computed_style": {
+              "display": "none",
+              "position": "static",
+              "gridTemplateColumns": "none",
+              "flexDirection": "row",
+              "padding": "0px",
+              "margin": "0px",
+              "gap": "normal",
+              "zIndex": "auto",
+              "overflow": "clip",
+              "transform": "none",
+              "opacity": "1",
+              "font": "11.4px / 23px Muli, Arial, Helvetica, sans-serif",
+              "lineHeight": "23px",
+              "letterSpacing": "0.75px",
+              "color": "rgb(33, 37, 41)",
+              "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "transition": "all",
+              "animation": "none",
+              "clipPath": "none"
+            },
+            "visibility": "hidden",
+            "units": "CSS px",
+            "coordinate_note": "Fixed/sticky elements require scroll offset normalization; use actual CSS top/right anchors, not document y."
+          },
+          "mobile": {
+            "bbox_document": {
+              "x": 0,
+              "y": 2526,
+              "width": 0,
+              "height": 0
+            },
+            "computed_style": {
+              "display": "none",
+              "position": "static",
+              "gridTemplateColumns": "none",
+              "flexDirection": "row",
+              "padding": "0px",
+              "margin": "0px",
+              "gap": "normal",
+              "zIndex": "auto",
+              "overflow": "clip",
+              "transform": "none",
+              "opacity": "1",
+              "font": "11.4px / 23px Muli, Arial, Helvetica, sans-serif",
+              "lineHeight": "23px",
+              "letterSpacing": "0.75px",
+              "color": "rgb(33, 37, 41)",
+              "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "transition": "all",
+              "animation": "none",
+              "clipPath": "none"
+            },
+            "visibility": "hidden",
+            "units": "CSS px",
+            "coordinate_note": "Fixed/sticky elements require scroll offset normalization; use actual CSS top/right anchors, not document y."
+          }
+        },
+        "source_evidence": "research/reference-engineering/roman-malli-20261214/desktop.html",
+        "reference_asset_use": "Evidence only; forbidden in new production site",
+        "recommended_resolution": "At least rendered width × DPR1; target DPR2 where crop demands it. Slot-specific dimensions are measured in geometry.",
+        "fit_evidence": "Computed objectFit/objectPosition in geometry; intrinsic image ratios in DOM images array.",
+        "briefing_status": "New business imagery must be different; own assets require confirmed rights or licensed stock.",
+        "quality_status": "Geometry measured; production asset suitability requires direct visual review."
+      },
+      {
+        "id": "media-node-57",
+        "node_id": "node-57",
+        "type": "image",
+        "geometry": {
+          "desktop": {
+            "bbox_document": {
+              "x": 0,
+              "y": 2390,
+              "width": 0,
+              "height": 0
+            },
+            "computed_style": {
+              "display": "none",
+              "position": "static",
+              "gridTemplateColumns": "none",
+              "flexDirection": "row",
+              "padding": "0px",
+              "margin": "0px",
+              "gap": "normal",
+              "zIndex": "auto",
+              "overflow": "clip",
+              "transform": "none",
+              "opacity": "1",
+              "font": "11.4px / 23px Muli, Arial, Helvetica, sans-serif",
+              "lineHeight": "23px",
+              "letterSpacing": "0.75px",
+              "color": "rgb(33, 37, 41)",
+              "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "transition": "all",
+              "animation": "none",
+              "clipPath": "none"
+            },
+            "visibility": "hidden",
+            "units": "CSS px",
+            "coordinate_note": "Fixed/sticky elements require scroll offset normalization; use actual CSS top/right anchors, not document y."
+          },
+          "mobile": {
+            "bbox_document": {
+              "x": 0,
+              "y": 942.859375,
+              "width": 390,
+              "height": 306.421875
+            },
+            "computed_style": {
+              "display": "block",
+              "position": "static",
+              "gridTemplateColumns": "none",
+              "flexDirection": "row",
+              "padding": "0px",
+              "margin": "0px",
+              "gap": "normal",
+              "zIndex": "auto",
+              "overflow": "clip",
+              "transform": "none",
+              "opacity": "1",
+              "font": "11.4px / 23px Muli, Arial, Helvetica, sans-serif",
+              "lineHeight": "23px",
+              "letterSpacing": "0.75px",
+              "color": "rgb(33, 37, 41)",
+              "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "transition": "all",
+              "animation": "none",
+              "clipPath": "none"
+            },
+            "visibility": "visible",
+            "units": "CSS px",
+            "coordinate_note": "Fixed/sticky elements require scroll offset normalization; use actual CSS top/right anchors, not document y."
+          }
+        },
+        "source_evidence": "research/reference-engineering/roman-malli-20261214/desktop.html",
+        "reference_asset_use": "Evidence only; forbidden in new production site",
+        "recommended_resolution": "At least rendered width × DPR1; target DPR2 where crop demands it. Slot-specific dimensions are measured in geometry.",
+        "fit_evidence": "Computed objectFit/objectPosition in geometry; intrinsic image ratios in DOM images array.",
+        "briefing_status": "New business imagery must be different; own assets require confirmed rights or licensed stock.",
+        "quality_status": "Geometry measured; production asset suitability requires direct visual review."
+      },
+      {
+        "id": "media-node-65",
+        "node_id": "node-65",
+        "type": "image",
+        "geometry": {
+          "desktop": {
+            "bbox_document": {
+              "x": 360,
+              "y": 1106.609375,
+              "width": 360,
+              "height": 514.28125
+            },
+            "computed_style": {
+              "display": "block",
+              "position": "static",
+              "gridTemplateColumns": "none",
+              "flexDirection": "row",
+              "padding": "0px",
+              "margin": "0px",
+              "gap": "normal",
+              "zIndex": "auto",
+              "overflow": "clip",
+              "transform": "none",
+              "opacity": "1",
+              "font": "11.4px / 23px Muli, Arial, Helvetica, sans-serif",
+              "lineHeight": "23px",
+              "letterSpacing": "0.75px",
+              "color": "rgb(33, 37, 41)",
+              "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "transition": "all",
+              "animation": "none",
+              "clipPath": "none"
+            },
+            "visibility": "visible",
+            "units": "CSS px",
+            "coordinate_note": "Fixed/sticky elements require scroll offset normalization; use actual CSS top/right anchors, not document y."
+          },
+          "mobile": {
+            "bbox_document": {
+              "x": 0,
+              "y": 2526,
+              "width": 0,
+              "height": 0
+            },
+            "computed_style": {
+              "display": "none",
+              "position": "static",
+              "gridTemplateColumns": "none",
+              "flexDirection": "row",
+              "padding": "0px",
+              "margin": "0px",
+              "gap": "normal",
+              "zIndex": "auto",
+              "overflow": "clip",
+              "transform": "none",
+              "opacity": "1",
+              "font": "11.4px / 23px Muli, Arial, Helvetica, sans-serif",
+              "lineHeight": "23px",
+              "letterSpacing": "0.75px",
+              "color": "rgb(33, 37, 41)",
+              "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "transition": "all",
+              "animation": "none",
+              "clipPath": "none"
+            },
+            "visibility": "hidden",
+            "units": "CSS px",
+            "coordinate_note": "Fixed/sticky elements require scroll offset normalization; use actual CSS top/right anchors, not document y."
+          }
+        },
+        "source_evidence": "research/reference-engineering/roman-malli-20261214/desktop.html",
+        "reference_asset_use": "Evidence only; forbidden in new production site",
+        "recommended_resolution": "At least rendered width × DPR1; target DPR2 where crop demands it. Slot-specific dimensions are measured in geometry.",
+        "fit_evidence": "Computed objectFit/objectPosition in geometry; intrinsic image ratios in DOM images array.",
+        "briefing_status": "New business imagery must be different; own assets require confirmed rights or licensed stock.",
+        "quality_status": "Geometry measured; production asset suitability requires direct visual review."
+      },
+      {
+        "id": "media-node-66",
+        "node_id": "node-66",
+        "type": "image",
+        "geometry": {
+          "desktop": {
+            "bbox_document": {
+              "x": 0,
+              "y": 2390,
+              "width": 0,
+              "height": 0
+            },
+            "computed_style": {
+              "display": "none",
+              "position": "static",
+              "gridTemplateColumns": "none",
+              "flexDirection": "row",
+              "padding": "0px",
+              "margin": "0px",
+              "gap": "normal",
+              "zIndex": "auto",
+              "overflow": "clip",
+              "transform": "none",
+              "opacity": "1",
+              "font": "11.4px / 23px Muli, Arial, Helvetica, sans-serif",
+              "lineHeight": "23px",
+              "letterSpacing": "0.75px",
+              "color": "rgb(33, 37, 41)",
+              "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "transition": "all",
+              "animation": "none",
+              "clipPath": "none"
+            },
+            "visibility": "hidden",
+            "units": "CSS px",
+            "coordinate_note": "Fixed/sticky elements require scroll offset normalization; use actual CSS top/right anchors, not document y."
+          },
+          "mobile": {
+            "bbox_document": {
+              "x": 0,
+              "y": 2526,
+              "width": 0,
+              "height": 0
+            },
+            "computed_style": {
+              "display": "none",
+              "position": "static",
+              "gridTemplateColumns": "none",
+              "flexDirection": "row",
+              "padding": "0px",
+              "margin": "0px",
+              "gap": "normal",
+              "zIndex": "auto",
+              "overflow": "clip",
+              "transform": "none",
+              "opacity": "1",
+              "font": "11.4px / 23px Muli, Arial, Helvetica, sans-serif",
+              "lineHeight": "23px",
+              "letterSpacing": "0.75px",
+              "color": "rgb(33, 37, 41)",
+              "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "transition": "all",
+              "animation": "none",
+              "clipPath": "none"
+            },
+            "visibility": "hidden",
+            "units": "CSS px",
+            "coordinate_note": "Fixed/sticky elements require scroll offset normalization; use actual CSS top/right anchors, not document y."
+          }
+        },
+        "source_evidence": "research/reference-engineering/roman-malli-20261214/desktop.html",
+        "reference_asset_use": "Evidence only; forbidden in new production site",
+        "recommended_resolution": "At least rendered width × DPR1; target DPR2 where crop demands it. Slot-specific dimensions are measured in geometry.",
+        "fit_evidence": "Computed objectFit/objectPosition in geometry; intrinsic image ratios in DOM images array.",
+        "briefing_status": "New business imagery must be different; own assets require confirmed rights or licensed stock.",
+        "quality_status": "Geometry measured; production asset suitability requires direct visual review."
+      },
+      {
+        "id": "media-node-67",
+        "node_id": "node-67",
+        "type": "image",
+        "geometry": {
+          "desktop": {
+            "bbox_document": {
+              "x": 0,
+              "y": 2390,
+              "width": 0,
+              "height": 0
+            },
+            "computed_style": {
+              "display": "none",
+              "position": "static",
+              "gridTemplateColumns": "none",
+              "flexDirection": "row",
+              "padding": "0px",
+              "margin": "0px",
+              "gap": "normal",
+              "zIndex": "auto",
+              "overflow": "clip",
+              "transform": "none",
+              "opacity": "1",
+              "font": "11.4px / 23px Muli, Arial, Helvetica, sans-serif",
+              "lineHeight": "23px",
+              "letterSpacing": "0.75px",
+              "color": "rgb(33, 37, 41)",
+              "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "transition": "all",
+              "animation": "none",
+              "clipPath": "none"
+            },
+            "visibility": "hidden",
+            "units": "CSS px",
+            "coordinate_note": "Fixed/sticky elements require scroll offset normalization; use actual CSS top/right anchors, not document y."
+          },
+          "mobile": {
+            "bbox_document": {
+              "x": 0,
+              "y": 1396.78125,
+              "width": 390,
+              "height": 351
+            },
+            "computed_style": {
+              "display": "block",
+              "position": "static",
+              "gridTemplateColumns": "none",
+              "flexDirection": "row",
+              "padding": "0px",
+              "margin": "0px",
+              "gap": "normal",
+              "zIndex": "auto",
+              "overflow": "clip",
+              "transform": "none",
+              "opacity": "1",
+              "font": "11.4px / 23px Muli, Arial, Helvetica, sans-serif",
+              "lineHeight": "23px",
+              "letterSpacing": "0.75px",
+              "color": "rgb(33, 37, 41)",
+              "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "transition": "all",
+              "animation": "none",
+              "clipPath": "none"
+            },
+            "visibility": "visible",
+            "units": "CSS px",
+            "coordinate_note": "Fixed/sticky elements require scroll offset normalization; use actual CSS top/right anchors, not document y."
+          }
+        },
+        "source_evidence": "research/reference-engineering/roman-malli-20261214/desktop.html",
+        "reference_asset_use": "Evidence only; forbidden in new production site",
+        "recommended_resolution": "At least rendered width × DPR1; target DPR2 where crop demands it. Slot-specific dimensions are measured in geometry.",
+        "fit_evidence": "Computed objectFit/objectPosition in geometry; intrinsic image ratios in DOM images array.",
+        "briefing_status": "New business imagery must be different; own assets require confirmed rights or licensed stock.",
+        "quality_status": "Geometry measured; production asset suitability requires direct visual review."
+      },
+      {
+        "id": "media-node-74",
+        "node_id": "node-74",
+        "type": "image",
+        "geometry": {
+          "desktop": {
+            "bbox_document": {
+              "x": 1080,
+              "y": 1106.609375,
+              "width": 360,
+              "height": 514.28125
+            },
+            "computed_style": {
+              "display": "block",
+              "position": "static",
+              "gridTemplateColumns": "none",
+              "flexDirection": "row",
+              "padding": "0px",
+              "margin": "0px",
+              "gap": "normal",
+              "zIndex": "auto",
+              "overflow": "clip",
+              "transform": "none",
+              "opacity": "1",
+              "font": "11.4px / 23px Muli, Arial, Helvetica, sans-serif",
+              "lineHeight": "23px",
+              "letterSpacing": "0.75px",
+              "color": "rgb(33, 37, 41)",
+              "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "transition": "all",
+              "animation": "none",
+              "clipPath": "none"
+            },
+            "visibility": "visible",
+            "units": "CSS px",
+            "coordinate_note": "Fixed/sticky elements require scroll offset normalization; use actual CSS top/right anchors, not document y."
+          },
+          "mobile": {
+            "bbox_document": {
+              "x": 0,
+              "y": 2526,
+              "width": 0,
+              "height": 0
+            },
+            "computed_style": {
+              "display": "none",
+              "position": "static",
+              "gridTemplateColumns": "none",
+              "flexDirection": "row",
+              "padding": "0px",
+              "margin": "0px",
+              "gap": "normal",
+              "zIndex": "auto",
+              "overflow": "clip",
+              "transform": "none",
+              "opacity": "1",
+              "font": "11.4px / 23px Muli, Arial, Helvetica, sans-serif",
+              "lineHeight": "23px",
+              "letterSpacing": "0.75px",
+              "color": "rgb(33, 37, 41)",
+              "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "transition": "all",
+              "animation": "none",
+              "clipPath": "none"
+            },
+            "visibility": "hidden",
+            "units": "CSS px",
+            "coordinate_note": "Fixed/sticky elements require scroll offset normalization; use actual CSS top/right anchors, not document y."
+          }
+        },
+        "source_evidence": "research/reference-engineering/roman-malli-20261214/desktop.html",
+        "reference_asset_use": "Evidence only; forbidden in new production site",
+        "recommended_resolution": "At least rendered width × DPR1; target DPR2 where crop demands it. Slot-specific dimensions are measured in geometry.",
+        "fit_evidence": "Computed objectFit/objectPosition in geometry; intrinsic image ratios in DOM images array.",
+        "briefing_status": "New business imagery must be different; own assets require confirmed rights or licensed stock.",
+        "quality_status": "Geometry measured; production asset suitability requires direct visual review."
+      },
+      {
+        "id": "media-node-75",
+        "node_id": "node-75",
+        "type": "image",
+        "geometry": {
+          "desktop": {
+            "bbox_document": {
+              "x": 0,
+              "y": 2390,
+              "width": 0,
+              "height": 0
+            },
+            "computed_style": {
+              "display": "none",
+              "position": "static",
+              "gridTemplateColumns": "none",
+              "flexDirection": "row",
+              "padding": "0px",
+              "margin": "0px",
+              "gap": "normal",
+              "zIndex": "auto",
+              "overflow": "clip",
+              "transform": "none",
+              "opacity": "1",
+              "font": "11.4px / 23px Muli, Arial, Helvetica, sans-serif",
+              "lineHeight": "23px",
+              "letterSpacing": "0.75px",
+              "color": "rgb(33, 37, 41)",
+              "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "transition": "all",
+              "animation": "none",
+              "clipPath": "none"
+            },
+            "visibility": "hidden",
+            "units": "CSS px",
+            "coordinate_note": "Fixed/sticky elements require scroll offset normalization; use actual CSS top/right anchors, not document y."
+          },
+          "mobile": {
+            "bbox_document": {
+              "x": 0,
+              "y": 2526,
+              "width": 0,
+              "height": 0
+            },
+            "computed_style": {
+              "display": "none",
+              "position": "static",
+              "gridTemplateColumns": "none",
+              "flexDirection": "row",
+              "padding": "0px",
+              "margin": "0px",
+              "gap": "normal",
+              "zIndex": "auto",
+              "overflow": "clip",
+              "transform": "none",
+              "opacity": "1",
+              "font": "11.4px / 23px Muli, Arial, Helvetica, sans-serif",
+              "lineHeight": "23px",
+              "letterSpacing": "0.75px",
+              "color": "rgb(33, 37, 41)",
+              "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "transition": "all",
+              "animation": "none",
+              "clipPath": "none"
+            },
+            "visibility": "hidden",
+            "units": "CSS px",
+            "coordinate_note": "Fixed/sticky elements require scroll offset normalization; use actual CSS top/right anchors, not document y."
+          }
+        },
+        "source_evidence": "research/reference-engineering/roman-malli-20261214/desktop.html",
+        "reference_asset_use": "Evidence only; forbidden in new production site",
+        "recommended_resolution": "At least rendered width × DPR1; target DPR2 where crop demands it. Slot-specific dimensions are measured in geometry.",
+        "fit_evidence": "Computed objectFit/objectPosition in geometry; intrinsic image ratios in DOM images array.",
+        "briefing_status": "New business imagery must be different; own assets require confirmed rights or licensed stock.",
+        "quality_status": "Geometry measured; production asset suitability requires direct visual review."
+      },
+      {
+        "id": "media-node-83",
+        "node_id": "node-83",
+        "type": "image",
+        "geometry": {
+          "desktop": {
+            "bbox_document": {
+              "x": 1080,
+              "y": 1620.890625,
+              "width": 360,
+              "height": 514.28125
+            },
+            "computed_style": {
+              "display": "block",
+              "position": "static",
+              "gridTemplateColumns": "none",
+              "flexDirection": "row",
+              "padding": "0px",
+              "margin": "0px",
+              "gap": "normal",
+              "zIndex": "auto",
+              "overflow": "clip",
+              "transform": "none",
+              "opacity": "1",
+              "font": "11.4px / 23px Muli, Arial, Helvetica, sans-serif",
+              "lineHeight": "23px",
+              "letterSpacing": "0.75px",
+              "color": "rgb(33, 37, 41)",
+              "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "transition": "all",
+              "animation": "none",
+              "clipPath": "none"
+            },
+            "visibility": "visible",
+            "units": "CSS px",
+            "coordinate_note": "Fixed/sticky elements require scroll offset normalization; use actual CSS top/right anchors, not document y."
+          },
+          "mobile": {
+            "bbox_document": {
+              "x": 0,
+              "y": 2526,
+              "width": 0,
+              "height": 0
+            },
+            "computed_style": {
+              "display": "none",
+              "position": "static",
+              "gridTemplateColumns": "none",
+              "flexDirection": "row",
+              "padding": "0px",
+              "margin": "0px",
+              "gap": "normal",
+              "zIndex": "auto",
+              "overflow": "clip",
+              "transform": "none",
+              "opacity": "1",
+              "font": "11.4px / 23px Muli, Arial, Helvetica, sans-serif",
+              "lineHeight": "23px",
+              "letterSpacing": "0.75px",
+              "color": "rgb(33, 37, 41)",
+              "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "transition": "all",
+              "animation": "none",
+              "clipPath": "none"
+            },
+            "visibility": "hidden",
+            "units": "CSS px",
+            "coordinate_note": "Fixed/sticky elements require scroll offset normalization; use actual CSS top/right anchors, not document y."
+          }
+        },
+        "source_evidence": "research/reference-engineering/roman-malli-20261214/desktop.html",
+        "reference_asset_use": "Evidence only; forbidden in new production site",
+        "recommended_resolution": "At least rendered width × DPR1; target DPR2 where crop demands it. Slot-specific dimensions are measured in geometry.",
+        "fit_evidence": "Computed objectFit/objectPosition in geometry; intrinsic image ratios in DOM images array.",
+        "briefing_status": "New business imagery must be different; own assets require confirmed rights or licensed stock.",
+        "quality_status": "Geometry measured; production asset suitability requires direct visual review."
+      },
+      {
+        "id": "media-node-84",
+        "node_id": "node-84",
+        "type": "image",
+        "geometry": {
+          "desktop": {
+            "bbox_document": {
+              "x": 0,
+              "y": 2390,
+              "width": 0,
+              "height": 0
+            },
+            "computed_style": {
+              "display": "none",
+              "position": "static",
+              "gridTemplateColumns": "none",
+              "flexDirection": "row",
+              "padding": "0px",
+              "margin": "0px",
+              "gap": "normal",
+              "zIndex": "auto",
+              "overflow": "clip",
+              "transform": "none",
+              "opacity": "1",
+              "font": "11.4px / 23px Muli, Arial, Helvetica, sans-serif",
+              "lineHeight": "23px",
+              "letterSpacing": "0.75px",
+              "color": "rgb(33, 37, 41)",
+              "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "transition": "all",
+              "animation": "none",
+              "clipPath": "none"
+            },
+            "visibility": "hidden",
+            "units": "CSS px",
+            "coordinate_note": "Fixed/sticky elements require scroll offset normalization; use actual CSS top/right anchors, not document y."
+          },
+          "mobile": {
+            "bbox_document": {
+              "x": 0,
+              "y": 2068.78125,
+              "width": 390,
+              "height": 351
+            },
+            "computed_style": {
+              "display": "block",
+              "position": "static",
+              "gridTemplateColumns": "none",
+              "flexDirection": "row",
+              "padding": "0px",
+              "margin": "0px",
+              "gap": "normal",
+              "zIndex": "auto",
+              "overflow": "clip",
+              "transform": "none",
+              "opacity": "1",
+              "font": "11.4px / 23px Muli, Arial, Helvetica, sans-serif",
+              "lineHeight": "23px",
+              "letterSpacing": "0.75px",
+              "color": "rgb(33, 37, 41)",
+              "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "transition": "all",
+              "animation": "none",
+              "clipPath": "none"
+            },
+            "visibility": "visible",
+            "units": "CSS px",
+            "coordinate_note": "Fixed/sticky elements require scroll offset normalization; use actual CSS top/right anchors, not document y."
+          }
+        },
+        "source_evidence": "research/reference-engineering/roman-malli-20261214/desktop.html",
+        "reference_asset_use": "Evidence only; forbidden in new production site",
+        "recommended_resolution": "At least rendered width × DPR1; target DPR2 where crop demands it. Slot-specific dimensions are measured in geometry.",
+        "fit_evidence": "Computed objectFit/objectPosition in geometry; intrinsic image ratios in DOM images array.",
+        "briefing_status": "New business imagery must be different; own assets require confirmed rights or licensed stock.",
+        "quality_status": "Geometry measured; production asset suitability requires direct visual review."
+      },
+      {
+        "id": "media-node-94",
+        "node_id": "node-94",
+        "type": "image",
+        "geometry": {
+          "desktop": {
+            "bbox_document": {
+              "x": 0,
+              "y": 2210.171875,
+              "width": 950,
+              "height": 542.84375
+            },
+            "computed_style": {
+              "display": "inline",
+              "position": "static",
+              "gridTemplateColumns": "none",
+              "flexDirection": "row",
+              "padding": "0px",
+              "margin": "0px",
+              "gap": "normal",
+              "zIndex": "auto",
+              "overflow": "clip",
+              "transform": "none",
+              "opacity": "1",
+              "font": "11.4px / 23px Muli, Arial, Helvetica, sans-serif",
+              "lineHeight": "23px",
+              "letterSpacing": "0.75px",
+              "color": "rgb(33, 37, 41)",
+              "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "transition": "all",
+              "animation": "none",
+              "clipPath": "none"
+            },
+            "visibility": "visible",
+            "units": "CSS px",
+            "coordinate_note": "Fixed/sticky elements require scroll offset normalization; use actual CSS top/right anchors, not document y."
+          },
+          "mobile": {
+            "bbox_document": {
+              "x": 0,
+              "y": 2699.78125,
+              "width": 390,
+              "height": 222.84375
+            },
+            "computed_style": {
+              "display": "inline",
+              "position": "static",
+              "gridTemplateColumns": "none",
+              "flexDirection": "row",
+              "padding": "0px",
+              "margin": "0px",
+              "gap": "normal",
+              "zIndex": "auto",
+              "overflow": "clip",
+              "transform": "none",
+              "opacity": "1",
+              "font": "11.4px / 23px Muli, Arial, Helvetica, sans-serif",
+              "lineHeight": "23px",
+              "letterSpacing": "0.75px",
+              "color": "rgb(33, 37, 41)",
+              "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "transition": "all",
+              "animation": "none",
+              "clipPath": "none"
+            },
+            "visibility": "visible",
+            "units": "CSS px",
+            "coordinate_note": "Fixed/sticky elements require scroll offset normalization; use actual CSS top/right anchors, not document y."
+          }
+        },
+        "source_evidence": "research/reference-engineering/roman-malli-20261214/desktop.html",
+        "reference_asset_use": "Evidence only; forbidden in new production site",
+        "recommended_resolution": "At least rendered width × DPR1; target DPR2 where crop demands it. Slot-specific dimensions are measured in geometry.",
+        "fit_evidence": "Computed objectFit/objectPosition in geometry; intrinsic image ratios in DOM images array.",
+        "briefing_status": "New business imagery must be different; own assets require confirmed rights or licensed stock.",
+        "quality_status": "Geometry measured; production asset suitability requires direct visual review."
+      }
+    ],
+    "motion_evidence": [
+      {
+        "id": "initial-fade",
+        "target_node_ids": [
+          "node-0"
+        ],
+        "mechanism": "CSS animate.css fadeIn on header and content wrapper",
+        "evidence_paths": [
+          "research/reference-engineering/roman-malli-20261214/animate.css",
+          "research/reference-engineering/roman-malli-20261214/desktop-dom.json"
+        ],
+        "timing_observed": [
+          {
+            "target": "<header class=\"header clear animated fadeIn delay-1s\" role=\"banner\">\n\n            <nav id=\"main-nav-container\" class=\"navbar navbar-light\" role=\"navigation\">\n\n\n                <!-- Toggler -->\n\n                <button class=\"navbar-toggler collapsed\" type=\"button\" data-toggle=\"collapse\" data-target=",
+            "timing": {
+              "delay": 1000,
+              "direction": "normal",
+              "duration": 1000,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "both",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "keyframes": [
+              {
+                "offset": 0,
+                "easing": "ease",
+                "composite": "auto",
+                "opacity": "0",
+                "computedOffset": 0
+              },
+              {
+                "offset": 1,
+                "easing": "ease",
+                "composite": "auto",
+                "opacity": "1",
+                "computedOffset": 1
+              }
+            ]
+          },
+          {
+            "target": "<div class=\"content-wrapper animated fadeIn delay-1s\">\n\n\n\n\n    <main role=\"main\" id=\"content\" class=\"fixiert\">\n\n        <!-- Header Bild-->\n        <div class=\"container-fluid px-0\">\n\n            <section class=\"headerImage \" id=\"HeaderImage\">\n\n                <!-- Titelbild -->\n\n                \n  ",
+            "timing": {
+              "delay": 1000,
+              "direction": "normal",
+              "duration": 1000,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "both",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "keyframes": [
+              {
+                "offset": 0,
+                "easing": "ease",
+                "composite": "auto",
+                "opacity": "0",
+                "computedOffset": 0
+              },
+              {
+                "offset": 1,
+                "easing": "ease",
+                "composite": "auto",
+                "opacity": "1",
+                "computedOffset": 1
+              }
+            ]
+          }
+        ],
+        "trigger": "document initial rendering",
+        "repeat": 1,
+        "reduced_motion_observed": "Dedicated screenshots saved; no claim of automatic video pause in original.",
+        "implementation": "Preserve measured 1000ms delay and 1000ms opacity entrance; content must remain available if JS fails. Reduced-motion access correction removes delay."
+      },
+      {
+        "id": "menu-lines",
+        "target_node_ids": [
+          "node-0"
+        ],
+        "mechanism": "Bootstrap collapse plus CSS icon-bar transforms",
+        "duration_ms": 200,
+        "easing": null,
+        "easing_quality": "unknown until matched applicable cascade; do not fabricate",
+        "trigger": "Toggle navigation click",
+        "evidence_paths": [
+          "research/reference-engineering/roman-malli-20261214/app.css",
+          "research/reference-engineering/roman-malli-20261214/main.js",
+          "research/reference-engineering/roman-malli-20261214/evidence/desktop-menu-open.png",
+          "research/reference-engineering/roman-malli-20261214/evidence/mobile-menu-open.png"
+        ],
+        "implementation": "Use interruptible CSS transform/opacity transitions and accessible expanded state; preserve menu composition. Add focus visibility and Escape close.",
+        "overlay_opacity_enter_ms": 500,
+        "overlay_opacity_exit_ms": 1000,
+        "icon_transform_delay_ms": 50,
+        "overlay_style_evidence": "app.css lines7270–7295; fixed full-viewport botanical background, opacity transition. Menu logo124×149 at75px top desktop,70px mobile; link line-height49px desktop,37px mobile."
+      },
+      {
+        "id": "botanical-video",
+        "target_node_ids": [
+          "node-42",
+          "node-43"
+        ],
+        "mechanism": "Encoded video motion, not scroll-linked transforms",
+        "reference_video_markup": "<video playsinline=\"playsinline\" autoplay=\"autoplay\" muted=\"muted\" loop=\"loop\">\n\n                      <source src=\"https://www.romanmalli.com/wp-content/themes/malli/img/videos/hg-startseite.mp4\" type=\"video/mp4\">\n\n                   </video>",
+        "container_opacity": 0.4,
+        "container_position": "absolute; content-height clipping; width100%",
+        "evidence_paths": [
+          "research/reference-engineering/roman-malli-20261214/app.css",
+          "research/reference-engineering/roman-malli-20261214/desktop.html"
+        ],
+        "playback": "See actual video markup for loop/autoplay/muted attributes; media motion is separate from container.",
+        "implementation": "Different licensed botanical video; muted loop, explicit pause control, poster under reduced motion; offscreen pause. Stock acquisition pending."
+      }
+    ],
+    "review_criteria": [
+      "Per-section equivalent desktop/mobile screenshots",
+      "Open/closed navigation and reduced-motion checks",
+      "No original reference media published",
+      "UI/UX palette and typography respected"
+    ]
+  },
+  "project_adaptations": [
+    "Newsletter becomes a direct WhatsApp link because no newsletter or subscription backend is established.",
+    "Workshops and garden visits become verified florist offerings.",
+    "Proposed wordmark instead of copying the reference logo.",
+    "Accessibility: visible focus, usable touch controls, reduced-motion video poster, no horizontal text overflow."
+  ]
+}

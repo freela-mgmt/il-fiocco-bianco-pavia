@@ -1,0 +1,2 @@
+import {getContent,basePath,siteUrl} from '../lib/content';import {FloristSite} from '../components/florist-site';
+export default function Home(){const c=getContent();const schema={'@context':'https://schema.org','@type':'WebPage',name:c.meta.title,description:c.meta.description,url:`${siteUrl}${basePath}/`,inLanguage:'it-IT'};return <><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(schema).replace(/</g,'\\u003c')}}/><FloristSite content={c} basePath={basePath}/></>}

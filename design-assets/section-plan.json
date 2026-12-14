@@ -1,0 +1,317 @@
+{
+  "creationMode": "catalog",
+  "segment": "floricultura",
+  "reference_owned_structure": true,
+  "sections": [
+    {
+      "id": "hero",
+      "page": "home",
+      "order": 0,
+      "title": "Botanical frame and centered logo",
+      "root_container_ids": [
+        "node-34"
+      ],
+      "component": "BotanicalHero",
+      "geometry": {
+        "desktop": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 592
+        },
+        "mobile": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 695.859375
+        }
+      },
+      "states": [
+        "default"
+      ],
+      "coverage": "verified structure in two viewports; intermediate widths not tested",
+      "evidence_paths": [
+        "research/reference-engineering/roman-malli-20261214/desktop-dom.json",
+        "research/reference-engineering/roman-malli-20261214/mobile-dom.json"
+      ]
+    },
+    {
+      "id": "intro",
+      "page": "home",
+      "order": 1,
+      "title": "Half text, half landscape photo",
+      "root_container_ids": [
+        "node-47"
+      ],
+      "component": "SplitIntroduction",
+      "geometry": {
+        "desktop": {
+          "x": 0,
+          "y": 592,
+          "width": 1440,
+          "height": 514.609375
+        },
+        "mobile": {
+          "x": 0,
+          "y": 695.859375,
+          "width": 390,
+          "height": 553.421875
+        }
+      },
+      "states": [
+        "default"
+      ],
+      "coverage": "verified structure in two viewports; intermediate widths not tested",
+      "evidence_paths": [
+        "research/reference-engineering/roman-malli-20261214/desktop-dom.json",
+        "research/reference-engineering/roman-malli-20261214/mobile-dom.json"
+      ]
+    },
+    {
+      "id": "quarters",
+      "page": "home",
+      "order": 2,
+      "title": "Four alternating quarter columns",
+      "root_container_ids": [
+        "node-58"
+      ],
+      "component": "QuarterServices",
+      "geometry": {
+        "desktop": {
+          "x": 0,
+          "y": 1106.609375,
+          "width": 1440,
+          "height": 514.28125
+        },
+        "mobile": {
+          "x": 0,
+          "y": 1249.28125,
+          "width": 390,
+          "height": 647
+        }
+      },
+      "states": [
+        "default"
+      ],
+      "coverage": "verified structure in two viewports; intermediate widths not tested",
+      "evidence_paths": [
+        "research/reference-engineering/roman-malli-20261214/desktop-dom.json",
+        "research/reference-engineering/roman-malli-20261214/mobile-dom.json"
+      ]
+    },
+    {
+      "id": "offset",
+      "page": "home",
+      "order": 3,
+      "title": "Half text, transparent quarter, photo quarter",
+      "root_container_ids": [
+        "node-76"
+      ],
+      "component": "OffsetServices",
+      "geometry": {
+        "desktop": {
+          "x": 0,
+          "y": 1620.890625,
+          "width": 1440,
+          "height": 514.28125
+        },
+        "mobile": {
+          "x": 0,
+          "y": 1896.28125,
+          "width": 390,
+          "height": 523.5
+        }
+      },
+      "states": [
+        "default"
+      ],
+      "coverage": "verified structure in two viewports; intermediate widths not tested",
+      "evidence_paths": [
+        "research/reference-engineering/roman-malli-20261214/desktop-dom.json",
+        "research/reference-engineering/roman-malli-20261214/mobile-dom.json"
+      ]
+    },
+    {
+      "id": "feature",
+      "page": "home",
+      "order": 4,
+      "title": "Overlapping feature panel and landscape image",
+      "root_container_ids": [
+        "node-89"
+      ],
+      "component": "DeliveryFeature",
+      "geometry": {
+        "desktop": {
+          "x": -15,
+          "y": 2135.171875,
+          "width": 1470,
+          "height": 692.84375
+        },
+        "mobile": {
+          "x": 0,
+          "y": 2419.78125,
+          "width": 390,
+          "height": 502.84375
+        }
+      },
+      "states": [
+        "default"
+      ],
+      "coverage": "verified structure in two viewports; intermediate widths not tested",
+      "evidence_paths": [
+        "research/reference-engineering/roman-malli-20261214/desktop-dom.json",
+        "research/reference-engineering/roman-malli-20261214/mobile-dom.json"
+      ]
+    },
+    {
+      "id": "enquiry",
+      "page": "home",
+      "order": 5,
+      "title": "Newsletter line",
+      "root_container_ids": [
+        "node-104"
+      ],
+      "component": "DirectEnquiry",
+      "geometry": {
+        "desktop": {
+          "x": -15,
+          "y": 2828.015625,
+          "width": 1470,
+          "height": 197
+        },
+        "mobile": {
+          "x": -15,
+          "y": 2922.625,
+          "width": 420,
+          "height": 101
+        }
+      },
+      "states": [
+        "default"
+      ],
+      "coverage": "verified structure in two viewports; intermediate widths not tested",
+      "evidence_paths": [
+        "research/reference-engineering/roman-malli-20261214/desktop-dom.json",
+        "research/reference-engineering/roman-malli-20261214/mobile-dom.json"
+      ]
+    },
+    {
+      "id": "footer",
+      "page": "home",
+      "order": 6,
+      "title": "Botanical footer and contact columns",
+      "root_container_ids": [
+        "node-126"
+      ],
+      "component": "ContactFooter",
+      "geometry": {
+        "desktop": {
+          "x": 0,
+          "y": 3050.015625,
+          "width": 1440,
+          "height": 339.796875
+        },
+        "mobile": {
+          "x": 0,
+          "y": 3041.125,
+          "width": 390,
+          "height": 328.390625
+        }
+      },
+      "states": [
+        "default"
+      ],
+      "coverage": "verified structure in two viewports; intermediate widths not tested",
+      "evidence_paths": [
+        "research/reference-engineering/roman-malli-20261214/desktop-dom.json",
+        "research/reference-engineering/roman-malli-20261214/mobile-dom.json"
+      ]
+    }
+  ],
+  "adaptations": [
+    "Newsletter becomes a direct WhatsApp link because no newsletter or subscription backend is established.",
+    "Workshops and garden visits become verified florist offerings.",
+    "Proposed wordmark instead of copying the reference logo.",
+    "Accessibility: visible focus, usable touch controls, reduced-motion video poster, no horizontal text overflow."
+  ],
+  "recipeVersion": "v1",
+  "recipeName": "Vitrine em cena",
+  "recipeRationale": "Visual flower offer and direct contact. Reference engineering overrides generic fullscreen video/card composition; factual section content remains catalog-supported.",
+  "recipe_sections": [
+    {
+      "id": "hero",
+      "type": "hero",
+      "content_requirements": [
+        "proposta central confirmada",
+        "CTA com destino real",
+        "mídia adequada ao enquadramento e com origem/licença registrada"
+      ],
+      "composition_prompt": "Criar uma hero que ocupe toda a primeira tela (100svh), de ponta a ponta, com vídeo de flores sendo arranjadas, com pétalas e mãos em foco. Navegação e texto sobre a mídia, sem moldura, margens laterais ou cantos arredondados. A proposta de floricultura e o CTA “Encomendar flores” devem ser legíveis desde o primeiro render. Conferir assunto em foco, recorte real no desktop/celular e contraste localizado; não escurecer a cena inteira sem necessidade.",
+      "structural_owner": "reference_blueprint"
+    },
+    {
+      "id": "collections",
+      "type": "collections",
+      "content_requirements": [
+        "categorias reais",
+        "ofertas associadas às categorias",
+        "imagens que representem as categorias"
+      ],
+      "composition_prompt": "Organizar a oferta de floricultura por ocasiões, estilos e tamanhos, usando somente categorias confirmadas. Usar painéis com mídia pertinente e títulos curtos, conduzindo à oferta detalhada. Contexto do segmento: buquês, arranjos e decoração floral.",
+      "structural_owner": "reference_blueprint"
+    },
+    {
+      "id": "shopping",
+      "type": "shopping",
+      "content_requirements": [
+        "catálogo real",
+        "nomes e características",
+        "preços/estoque somente quando confirmados",
+        "canal real de consulta ou compra"
+      ],
+      "composition_prompt": "Apresentar buquês, arranjos e decoração floral de floricultura com navegação por ocasiões, estilos e tamanhos. Usar registros reais e cartões com imagem correspondente, informações de decisão e ação explícita. Priorizar seleção enxuta e acesso ao conjunto completo.",
+      "structural_owner": "reference_blueprint"
+    },
+    {
+      "id": "craft",
+      "type": "craft",
+      "content_requirements": [
+        "etapas ou detalhes documentados",
+        "fotos reais ou ilustrações identificadas"
+      ],
+      "composition_prompt": "Apresentar processo e detalhes relacionado a buquês, arranjos e decoração floral de floricultura, usando detalhes reais, imagens nítidas e legendas com contexto. Alternar imagem ampla e texto curto; não repetir uma hero em cada seção.",
+      "structural_owner": "reference_blueprint"
+    },
+    {
+      "id": "proof",
+      "type": "proof",
+      "content_requirements": [
+        "avaliações/depoimentos com fonte e autorização quando necessária",
+        "data e origem de números divulgados"
+      ],
+      "composition_prompt": "Apresentar somente provas verificáveis de floricultura: avaliações com origem, depoimentos atribuídos ou credenciais reais. Não inventar nomes, estrelas, contadores, logotipos de clientes ou volume de atendimento. Mostrar a fonte e contexto perto da afirmação.",
+      "structural_owner": "reference_blueprint"
+    },
+    {
+      "id": "faq",
+      "type": "faq",
+      "content_requirements": [
+        "dúvidas pertinentes",
+        "respostas confirmadas sobre a operação"
+      ],
+      "composition_prompt": "Responder dúvidas práticas antes de encomendar flores em floricultura, principalmente sobre ocasiões, estilos e tamanhos. Usar perguntas pertinentes e respostas confirmadas. Evitar FAQ de preenchimento; manter condições essenciais também próximas da oferta.",
+      "structural_owner": "reference_blueprint"
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "content_requirements": [
+        "canais comerciais publicados/validados",
+        "endereço e horários quando disponíveis",
+        "destino da ação principal"
+      ],
+      "composition_prompt": "Encerrar o percurso de floricultura com o CTA “Encomendar flores”, canais reais e informação necessária para prosseguir. Usar WhatsApp apenas validado, e-mail publicado ou telefone/agenda reais. Formulário que armazene dados ou envio de mensagens exige integração própria; na prévia, identificar demonstrações e não simular sucesso.",
+      "structural_owner": "reference_blueprint"
+    }
+  ]
+}

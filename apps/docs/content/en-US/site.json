@@ -1,0 +1,22 @@
+{
+  "title": "Il Fiocco Bianco — preview documentation",
+  "description": "T0 static proposal based on public business sources and Roman Malli measured reference geometry.",
+  "sections": [
+    {
+      "title": "Scope",
+      "text": "Italian static homepage with published business WhatsApp, Instagram and Maps links. No data collection, payment, booking system or Firebase backend."
+    },
+    {
+      "title": "Content and licensing",
+      "text": "Public sources identify Paola and Angelica and Pavia-area delivery. Official Instagram hours take precedence over an older directory schedule. Photographs are illustrative licensed stock; original business media remain research-only pending rights confirmation. No prices are invented. WhatsApp catalog contents could not be extracted publicly."
+    },
+    {
+      "title": "Architecture and shift keys",
+      "text": "ContentFactory extends AbstractFactory and receives ConfigManager. infra.cms.provider=json; infra.config.provider=json, with env config adapter. CMS and configuration boundaries validate with Zod. Tokens and components are separate packages."
+    },
+    {
+      "title": "Checks and preview limits",
+      "text": "Website and documentation static exports pass. Direct desktop/mobile inspection covers navigation, images, links and reduced motion; the botanical video pauses under reduced motion and offers manual control. Lighthouse is measured separately; no previous owned-site baseline exists. Preview remains noindex. Tests, lint, coverage and Storybook are disabled. Catalog content and business media publication rights remain unconfirmed; stock is clearly illustrative."
+    }
+  ]
+}

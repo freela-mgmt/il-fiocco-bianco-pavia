@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "title": "Il Fiocco Bianco — Fiori e piante a Pavia",
+    "description": "Una proposta di sito per Il Fiocco Bianco: fiori, piante, confezioni regalo e consegne a Pavia e dintorni."
+  },
+  "brand": {
+    "name": "Il Fiocco Bianco",
+    "city": "Pavia",
+    "phone": "+393515246405",
+    "address": "Via Aldo Dolcini / Via Stafforini snc, 27100 Pavia PV",
+    "hours": "Mercoledì–domenica, 08:30–17:00. Lunedì e martedì chiuso.",
+    "whatsapp": "https://wa.me/393515246405",
+    "instagram": "https://www.instagram.com/ilfioccobianco/",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Il+Fiocco+Bianco+Pavia"
+  },
+  "nav": [
+    {
+      "label": "Fiori",
+      "href": "#fiori"
+    },
+    {
+      "label": "Piante e regali",
+      "href": "#regali"
+    },
+    {
+      "label": "Consegne",
+      "href": "#consegne"
+    },
+    {
+      "label": "Contatti",
+      "href": "#contatti"
+    }
+  ],
+  "hero": {
+    "title": "Il Fiocco\nBianco",
+    "subtitle": "Fiori e piante · Pavia",
+    "scroll": "Scopri i fiori"
+  },
+  "intro": {
+    "eyebrow": "Bouquet e composizioni",
+    "title": "Un pensiero,\nun fiore.",
+    "action": "Parliamone su WhatsApp"
+  },
+  "quarters": [
+    {
+      "title": "Piante\nda regalare",
+      "eyebrow": "Verde e confezioni regalo"
+    },
+    {
+      "title": "Per le tue\noccasioni",
+      "eyebrow": "Composizioni floreali"
+    }
+  ],
+  "offset": {
+    "title": "Fiori per\ni tuoi momenti",
+    "eyebrow": "Allestimenti e idee regalo",
+    "photoTitle": "Un pensiero\nche resta",
+    "photoEyebrow": "Chiedi una composizione"
+  },
+  "feature": {
+    "title": "Fiori da far arrivare,\na Pavia e dintorni.",
+    "text": "Per un regalo o un’occasione speciale, Paola e Angelica ti aiutano a scegliere fiori, piante e confezioni. Scrivi per conoscere disponibilità e modalità di consegna.",
+    "action": "Chiedi informazioni"
+  },
+  "ui": {
+    "openMenu": "Apri il menu",
+    "closeMenu": "Chiudi il menu",
+    "enquiry": "Scrivici",
+    "enquiryText": "Raccontaci la tua idea",
+    "visit": "Vieni a trovarci",
+    "contact": "Parliamone",
+    "social": "I lavori e le novità",
+    "instagram": "Segui Il Fiocco Bianco",
+    "preview": "Proposta indipendente di sito, non sito ufficiale. Fotografie illustrative da Pexels e Unsplash; non rappresentano lavori o prodotti del negozio.",
+    "imageBouquet": "Bouquet autunnale su fondo chiaro, fotografia illustrativa",
+    "imagePeony": "Bouquet di peonie rosa, fotografia illustrativa",
+    "imageWhite": "Fiori bianchi e boccioli verdi, fotografia illustrativa",
+    "imageRibbon": "Fiori arancioni con nastri colorati, fotografia illustrativa",
+    "imageCorner": "Fiori colorati su fondo bianco, fotografia illustrativa",
+    "pauseMotion": "Pausa il movimento dello sfondo",
+    "resumeMotion": "Riprendi il movimento dello sfondo"
+  }
+}
