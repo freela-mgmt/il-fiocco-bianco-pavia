@@ -16,7 +16,7 @@
     },
     {
       "title": "Checks and preview limits",
-      "text": "Website and documentation static exports pass. Direct desktop/mobile inspection covers navigation, images, links and reduced motion; the botanical video pauses under reduced motion and offers manual control. Lighthouse is measured separately; no previous owned-site baseline exists. Preview remains noindex. Tests, lint, coverage and Storybook are disabled. Catalog content and business media publication rights remain unconfirmed; stock is clearly illustrative."
+      "text": "Website and documentation static exports pass. Direct desktop/mobile inspection covers navigation, images, links and reduced motion; the botanical video pauses under reduced motion and offers manual control. Lighthouse is measured separately; no previous owned-site baseline exists. Preview remains noindex. Tests, lint, coverage and Storybook are disabled. Catalog content and business media publication rights remain unconfirmed; stock is clearly illustrative. Published mobile Lighthouse: performance96, accessibility100, best practices100, SEO66 (intentional noindex); LCP2.5s, CLS0, TBT100ms. These are laboratory measurements, not a real-user or WCAG certification."
     }
   ]
 }
